@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Plan Premium - Nexus Security</title>
+    <style>
+        body { background: #0b0e14; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; }
+        .contenedor { max-width: 900px; margin: 0 auto; padding: 3rem 5%; }
+        
+        .banner-premium { background: #151921; padding: 40px; border-radius: 15px; border-left: 5px solid #a855f7; margin-bottom: 30px; }
+        h1 { color: #a855f7; }
+        
+        .caja-detalle { background: #151921; padding: 30px; border-radius: 15px; border: 1px solid #333; margin-bottom: 30px; }
+        
+        .caja-formulario { background: #151921; padding: 30px; border-radius: 15px; border: 1px solid #a855f7; }
+        .form-control { background: #0b0e14; border: 1px solid #a855f7; color: white; }
+        .form-control:focus { background: #0b0e14; color: white; border-color: #fff; box-shadow: none; }
+        .btn-enviar { background: #a855f7; color: #ffffff; font-weight: bold; border: none; padding: 12px 30px; width: 100%; }
+        .btn-enviar:hover { background: #9333ea; color: #fff; }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <div class="banner-premium">
+            <h1>Instalación Premium</h1>
+            <p>Máxima seguridad con tecnología de vanguardia y control total.</p>
+        </div>
+
+        <div class="caja-detalle">
+            <h3>¿Qué incluye este plan?</h3>
+            <ul>
+                <li>Instalación de 4 cámaras 4K de alta resolución.</li>
+                <li>Sensores de movimiento y apertura en puntos críticos.</li>
+                <li>Acceso remoto total desde cualquier lugar.</li>
+                <li>Soporte técnico preferencial 24/7.</li>
+                <li>Almacenamiento en la nube incluido.</li>
+            </ul>
+            <h2 style="color: #a855f7;">S/ 599</h2>
+        </div>
+
+        <div class="caja-formulario">
+            <h3>Solicitar Plan Premium</h3>
+            <form action="mailto:tu-correo@ejemplo.com" method="post" enctype="text/plain">
+                <div class="mb-3">
+                    <label>Nombre Completo</label>
+                    <input type="text" class="form-control" name="nombre" required>
+                </div>
+                <div class="mb-3">
+                    <label>Dirección para Evaluación</label>
+                    <input type="text" class="form-control" name="direccion" required>
+                </div>
+                <div class="mb-3">
+                    <label>Teléfono de Contacto</label>
+                    <input type="tel" class="form-control" name="telefono" required>
+                </div>
+                <button type="submit" class="btn btn-enviar">Confirmar Solicitud Premium</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

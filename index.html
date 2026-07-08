@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Nexus Security</title>
+    <style>
+        body { 
+            background: radial-gradient(circle at 50% 50%, #161c28 0%, #0b0e14 100%) !important;
+            background-attachment: fixed !important;
+            color: #e0e0e0; font-family: 'Segoe UI', sans-serif; margin: 0;
+        }
+
+        .banner-hero {
+            width: 100%; height: 500px;
+            background: linear-gradient(rgba(11, 14, 20, 0.8), rgba(11, 14, 20, 0.8)), url('images/matrix.gif') no-repeat center center;
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 10%; margin-bottom: 3rem; border-bottom: 3px solid #0dcaf0;
+        }
+        #banner-text { transition: opacity 2s ease-in-out; opacity: 1; }
+        .banner-img { max-width: 600px !important; width: 100%; height: auto; transition: transform 0.5s ease; }
+        .banner-img:hover { transform: scale(1.08); filter: drop-shadow(0 0 15px #0dcaf0); }
+
+        nav { padding: 1.2rem 5%; background-color: rgba(11, 14, 20, 0.95); border-bottom: 2px solid #0dcaf0; display: flex; justify-content: space-between; align-items: center; }
+        .logo-box { color: #0dcaf0; font-size: 1.5rem; font-weight: bold; display: flex; align-items: center; }
+        .logo-box img { width: 50px; margin-right: 15px; }
+        nav a { color: #fff; text-decoration: none; margin-left: 2rem; font-weight: 500; }
+        nav a:hover { color: #0dcaf0; }
+        footer { padding: 40px 5%; background: #151921; border-top: 2px solid #0dcaf0; margin-top: 50px; }
+
+        @keyframes flotar { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-15px); } }
+        .tarjeta { height: 350px; perspective: 1000px; cursor: pointer; animation: flotar 4s ease-in-out infinite; }
+        .cara { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; transition: 0.8s; border-radius: 10px; border: 1px solid #0dcaf0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; }
+        .cara-frontal { background: #151921; }
+        .cara-frontal img { width: 80px; height: 80px; object-fit: cover; border-radius: 50%; border: 2px solid #0dcaf0; margin-bottom: 15px; }
+        .cara-trasera { background: #0b0e14; transform: rotateY(180deg); text-align: center; border: 2px solid #0dcaf0; }
+        .tarjeta:hover .cara-frontal { transform: rotateY(180deg); }
+        .tarjeta:hover .cara-trasera { transform: rotateY(0deg); }
+        .btn-nexus { background: #0dcaf0; border: none; color: #000; font-weight: bold; padding: 10px 20px; border-radius: 5px; text-decoration: none; display: inline-block; margin-top: 10px; }
+
+        .quienes-somos { padding: 80px 10%; text-align: center; background: rgba(13, 202, 240, 0.05); margin-top: 50px; }
+        .productos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; padding: 0 5%; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-box">
+            <a href="index.html"><img src="images/escudo nexus.png" alt="Logo"></a>
+            NEXUS SECURITY
+        </div>
+        <div>
+            <a href="index.html">Inicio</a>
+            <a href="pages/servicio.html">Servicios</a>
+            <a href="pages/contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <section class="banner-hero">
+        <div class="text-white" id="banner-text">
+            <h1 style="font-size: 5rem; color: #0dcaf0; text-transform: uppercase; font-weight: 800;" id="titulo">PROTECCIÓN TOTAL</h1>
+            <p style="font-size: 1.8rem; border-left: 4px solid #0dcaf0; padding-left: 15px;" id="subtitulo">Tecnología avanzada para un mundo más seguro.</p>
+        </div>
+        <img src="images/candado.png" class="banner-img" alt="Seguridad">
+    </section>
+
+    <script>
+        const frases = [
+            { t: "PROTECCIÓN TOTAL", s: "Tecnología avanzada para un mundo más seguro." },
+            { t: "VIGILANCIA 24/7", s: "Monitoreo inteligente para tu tranquilidad." },
+            { t: "BLINDAJE Y ALERTA", s: "Seguridad Y Alertas Instantáneas" }
+        ];
+        let indice = 0;
+        setInterval(() => {
+            document.getElementById('banner-text').style.opacity = 0;
+            setTimeout(() => {
+                indice = (indice + 1) % frases.length;
+                document.getElementById('titulo').innerText = frases[indice].t;
+                document.getElementById('subtitulo').innerText = frases[indice].s;
+                document.getElementById('banner-text').style.opacity = 1;
+            }, 2000);
+        }, 6000);
+    </script>
+
+    <div class="contenedor">
+        <section class="productos">
+            <div class="tarjeta">
+                <div class="cara cara-frontal"><img src="images/camara 2 mediana.png" alt="Cámaras HD"><h3>Cámaras HD</h3></div>
+                <div class="cara cara-trasera"><p>Monitoreo 24/7 con IA avanzada.</p><a href="pages/camaras12.html" class="btn-nexus">Ver más</a></div>
+            </div>
+            <div class="tarjeta">
+                <div class="cara cara-frontal"><img src="images/alarma trans.webp" alt="Alarmas Inteligentes"><h3>Alarmas Inteligentes</h3></div>
+                <div class="cara cara-trasera"><p>Detección inmediata de intrusiones.</p><a href="pages/alarmas12.html" class="btn-nexus">Ver más</a></div>
+            </div>
+            <div class="tarjeta">
+                <div class="cara cara-frontal"><img src="images/candado.gif" alt="Ciberseguridad"><h3>Ciberseguridad</h3></div>
+                <div class="cara cara-trasera"><p>Blindaje digital contra ataques.</p><a href="pages/CIBESEGURIDAD.HTML" class="btn-nexus">Ver más</a></div>
+            </div>
+        </section>
+    </div>
+
+    <section class="quienes-somos">
+        <h2 style="color: #0dcaf0; font-size: 3rem;">¿Quiénes Somos?</h2>
+        <p style="font-size: 1.4rem; color: #ccc; max-width: 800px; margin: 0 auto;">En <strong>Nexus Security</strong>, somos expertos en el diseño e implementación de sistemas de protección de vanguardia.</p>
+    </section>
+
+    <footer>
+        <div class="row text-center">
+            <div class="col-md-4"><h5>📍 Ubicación</h5><p>San Juan de Miraflores, Lima, Perú</p></div>
+            <div class="col-md-4"><h5>📞 Contacto</h5><p>Tel: +51 999 888 777</p></div>
+            <div class="col-md-4"><h5>🛡️ Sobre Nexus</h5><p>Protección integral avanzada.</p></div>
+        </div>
+        <div class="row mt-4">
+            <div class="col-12">
+                <iframe src="https://www.google.com/maps?q=San+Juan+de+Miraflores,+Lima,+Peru&output=embed" width="100%" height="300" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

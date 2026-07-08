@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Contacto - Nexus Security</title>
+    <style>
+        body { background: #0b0e14; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; }
+        nav { padding: 1.2rem 10%; background: rgba(11, 14, 20, 0.95); border-bottom: 2px solid #0dcaf0; display: flex; justify-content: space-between; align-items: center; }
+        .logo-box { color: #0dcaf0; font-size: 1.5rem; font-weight: bold; display: flex; align-items: center; }
+        .logo-box img { width: 50px; margin-right: 15px; }
+        nav a { color: #fff; text-decoration: none; margin-left: 2rem; font-weight: 500; }
+        nav a:hover { color: #0dcaf0; }
+
+        .banner { background: linear-gradient(rgba(11, 14, 20, 0.8), rgba(13, 202, 240, 0.1)); padding: 60px 10%; border-bottom: 2px solid #0dcaf0; text-align: center; }
+        h1 { color: #0dcaf0; text-transform: uppercase; letter-spacing: 2px; }
+
+        .contenedor { max-width: 1000px; margin: 40px auto; padding: 0 5%; }
+        .caja-contacto { background: #151921; padding: 40px; border-radius: 15px; border: 1px solid #0dcaf0; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .info-item { margin-bottom: 25px; }
+        .info-item h5 { color: #0dcaf0; }
+        
+        .form-control { background: #0b0e14; border: 1px solid #0dcaf0; color: white; padding: 12px; }
+        .btn-enviar { background: #0dcaf0; color: #0b0e14; font-weight: bold; border: none; padding: 12px 30px; width: 100%; transition: 0.3s; }
+        .btn-enviar:hover { background: #fff; transform: scale(1.02); }
+
+        footer { padding: 50px 10%; background: #05070a; border-top: 2px solid #0dcaf0; margin-top: 50px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-box">
+            <a href="../index.html"><img src="../images/escudo nexus.png" alt="Logo"></a> NEXUS SECURITY
+        </div>
+        <div>
+            <a href="../index.html">Inicio</a>
+            <a href="servicio.html">Servicios</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <div class="banner">
+        <h1>Contacto Directo</h1>
+        <p class="lead">Estamos listos para proteger tu infraestructura. Envíanos un mensaje o visítanos.</p>
+    </div>
+
+    <div class="contenedor">
+        <div class="caja-contacto">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="info-item">
+                        <h5>WhatsApp / Teléfono</h5>
+                        <p>+51 9XX XXX XXX</p>
+                    </div>
+                    <div class="info-item">
+                        <h5>Ubicación</h5>
+                        <p>San Juan de Miraflores, Lima, Perú</p>
+                    </div>
+                    <div class="info-item">
+                        <h5>Horario</h5>
+                        <p>Lunes a Sábado: 9:00 AM - 7:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <form action="mailto:tu-correo@ejemplo.com" method="post" enctype="text/plain">
+                        <input type="text" class="form-control mb-3" placeholder="Tu Nombre" name="nombre" required>
+                        <input type="email" class="form-control mb-3" placeholder="Tu Email" name="email" required>
+                        <textarea class="form-control mb-3" placeholder="Tu Mensaje" name="mensaje" rows="4" required></textarea>
+                        <button type="submit" class="btn btn-enviar">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h5 style="color: #0dcaf0;">Nexus Security</h5>
+        <p>Soluciones integrales de seguridad física y digital.</p>
+        <p style="font-size: 0.8rem;">© 2026 Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

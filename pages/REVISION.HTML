@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Agendar Revisión - Nexus Security</title>
+    <style>
+        body { background: #0b0e14; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; }
+        .contenedor { max-width: 800px; margin: 0 auto; padding: 3rem 5%; }
+        
+        .caja-formulario { background: #151921; padding: 40px; border-radius: 15px; border: 1px solid #ffc107; }
+        h2 { color: #ffc107; margin-bottom: 20px; }
+        
+        .form-control { background: #0b0e14; border: 1px solid #ffc107; color: white; }
+        .form-control:focus { background: #0b0e14; color: white; border-color: #fff; box-shadow: none; }
+        .btn-enviar { background: #ffc107; color: #0b0e14; font-weight: bold; border: none; padding: 12px 30px; width: 100%; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <div class="caja-formulario">
+            <h2>Agendar Revisión Técnica</h2>
+            <p>Selecciona una fecha y danos tus datos para realizar el mantenimiento preventivo de tu sistema.</p>
+            
+            <form action="mailto:tu-correo@ejemplo.com" method="post" enctype="text/plain">
+                <div class="mb-3">
+                    <label>Nombre del Cliente</label>
+                    <input type="text" class="form-control" name="nombre" required>
+                </div>
+                <div class="mb-3">
+                    <label>Fecha sugerida para la revisión</label>
+                    <input type="date" class="form-control" name="fecha" required>
+                </div>
+                <div class="mb-3">
+                    <label>Tipo de Sistema Instalado</label>
+                    <select class="form-control" name="sistema">
+                        <option value="basico">Sistema Básico (2 cámaras)</option>
+                        <option value="premium">Sistema Premium (4 cámaras)</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label>Comentarios adicionales</label>
+                    <textarea class="form-control" name="comentarios" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-enviar">Confirmar Cita de Mantenimiento</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
